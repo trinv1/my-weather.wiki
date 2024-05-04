@@ -22,5 +22,7 @@ Click save and it will take you back to your locations home page and the unit of
 On the top right hand corner of your home page there is an about option.
 When clicked this brings you to a page that explains all about what the app is and does.
 
+The dimension template I used to create the app was Samsung S8+.
+
 Thanks for using my app!
 
